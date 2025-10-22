@@ -1,0 +1,23 @@
+Metadata-Version: 2.4
+Name: pygeospatial
+Version: 0.1.0
+Summary: Simple geospatial utilities
+Author: Mansi
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Provides-Extra: geo
+Requires-Dist: shapely>=2.0; extra == "geo"
+Requires-Dist: geopandas>=0.13; extra == "geo"
+
+# pygeospatial
+
+Small geospatial utilities for quick geometry operations.
+
+## Installation
+
+### 1. Editable install (for dev)
+```bash
+pip install -e .

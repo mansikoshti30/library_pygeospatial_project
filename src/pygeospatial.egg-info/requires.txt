@@ -1,0 +1,4 @@
+
+[geo]
+shapely>=2.0
+geopandas>=0.13

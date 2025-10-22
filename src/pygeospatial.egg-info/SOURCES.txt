@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+setup.cfg
+src/pygeospatial/__init__.py
+src/pygeospatial/geometry.py
+src/pygeospatial/io.py
+src/pygeospatial/utils.py
+src/pygeospatial.egg-info/PKG-INFO
+src/pygeospatial.egg-info/SOURCES.txt
+src/pygeospatial.egg-info/dependency_links.txt
+src/pygeospatial.egg-info/requires.txt
+src/pygeospatial.egg-info/top_level.txt
+tests/test_geometry.py
